@@ -1,6 +1,6 @@
 def add(a, b):
     # Return the sum of the two parameters.
-    return a + b
+    return a * b
 
 
 def multiply(a, b):
